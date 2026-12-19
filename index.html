@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TrigoMaster — Jogo Interativo de Trigonometria</title>
+    <meta
+      name="description"
+      content="Aprende os básicos da trigonometria a jogar: triângulo retângulo, SOH-CAH-TOA, ângulos notáveis, problemas reais e círculo trigonométrico interativo."
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1020'/%3E%3Cpolygon points='12,50 52,50 52,14' fill='rgba(56,189,248,0.2)' stroke='%23fbbf24' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='12' cy='50' r='4' fill='%23fbbf24'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="./" class="brand" id="brandHomeLink">
+          <span class="brand-logo" aria-hidden="true">📐</span>
+          <span class="brand-name">Trigo<strong>Master</strong></span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+          <button class="nav-link active" type="button" id="navHomeBtn">🗺️ Mundos</button>
+          <button class="nav-link" type="button" id="navLabBtn">🧪 Laboratório</button>
+          <button class="nav-link" type="button" id="guideOpenBtn">📖 Fórmulas</button>
+        </nav>
+
+        <div class="header-hud">
+          <span class="nav-stat xp" id="navXpBadge" title="Experiência acumulada">🌱 0 XP</span>
+          <span class="nav-stat stars" id="navStarsBadge" title="Estrelas conquistadas">★ 0/15</span>
+          <button class="icon-btn" type="button" id="soundToggleBtn" aria-label="Desativar som">
+            🔊
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app" class="app-container" aria-live="polite"></main>
+
+    <footer class="site-footer">
+      <p>
+        <strong>TrigoMaster</strong> · Aprende Trigonometria a Jogar · 100% Web Estática pronta para
+        GitHub Pages
+      </p>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
